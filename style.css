@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.hero-section {
+  height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+  padding-top: 156px;
+}
+
+.hero-btn {
+  background-color: #09afb5;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #0b5a68;
+  color: white;
+  transform: scale(1.05);
+}
+
+#aboutCarousel img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+.custom-btn {
+  background-color: #09afb5;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.custom-btn:hover {
+  background-color: #0b5a68;
+  color: white;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #0b5a68;
+  color: white;
+}
+
+.contact-form {
+  max-width: 600px;
+  background-color: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  background-color: rgba(255,255,255,0.1);
+  border: none;
+  color: white;
+  padding: 12px;
+}
+
+.contact-form .form-control::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  box-shadow: none;
+  border: 1px solid white;
+  background-color: rgba(255,255,255,0.15);
+  color: white;
+}
+
+.contact-form .form-select option {
+  color: black;
+}
