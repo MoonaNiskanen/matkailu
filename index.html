@@ -615,41 +615,72 @@
     <form id="contactForm" class="contact-form mx-auto mt-5">
 
       <div class="mb-3">
-        <input
-          type="text"
-          class="form-control"
-          placeholder="Nimesi"
-          required
-        >
-      </div>
+
+      <label for="name" class="form-label">
+      Nimi
+      </label>
+
+      <input
+      id="name"
+      type="text"
+      class="form-control"
+      placeholder="Nimesi"
+      required
+      >
+
+</div>
 
       <div class="mb-3">
-        <input
-          type="email"
-          class="form-control"
-          placeholder="Sähköpostiosoite"
-          required
-        >
-      </div>
 
-      <div class="mb-3">
-        <select class="form-select">
-          <option selected>
-            Valitse matkakohde
-          </option>
-          <option>Islanti</option>
-          <option>Norja</option>
-          <option>Suomi</option>
-        </select>
-      </div>
+  <label for="email" class="form-label">
+    Sähköpostiosoite
+  </label>
 
-      <div class="mb-3">
-        <textarea
-          class="form-control"
-          rows="5"
-          placeholder="Kirjoita viestisi..."
-        ></textarea>
-      </div>
+  <input
+    id="email"
+    type="email"
+    class="form-control"
+    placeholder="Sähköpostiosoite"
+    required
+  >
+
+</div>
+
+     <div class="mb-3">
+
+  <label for="destination" class="form-label">
+    Matkakohde
+  </label>
+
+  <select
+    id="destination"
+    class="form-select"
+  >
+    <option selected>
+      Valitse matkakohde
+    </option>
+
+    <option>Islanti</option>
+    <option>Norja</option>
+    <option>Suomi</option>
+  </select>
+
+</div>
+
+     <div class="mb-3">
+
+  <label for="message" class="form-label">
+    Viesti
+  </label>
+
+  <textarea
+    id="message"
+    class="form-control"
+    rows="5"
+    placeholder="Kirjoita viestisi..."
+  ></textarea>
+
+</div>
 
       <button type="submit" class="btn hero-btn btn-lg w-100">
         Lähetä viesti
