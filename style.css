@@ -1,3 +1,10 @@
+.navbar .nav-link {
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  color: #09afb5 !important;
+}
 body {
   font-family: Arial, sans-serif;
 }
@@ -14,7 +21,7 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0, 0, 0, 0.7);
 }
 
 .hero-section .container {
